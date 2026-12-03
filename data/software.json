@@ -1286,6 +1286,30 @@
       "link_ok": true
     },
     {
+      "id": "orkas",
+      "name": "Orkas",
+      "category": "artificial-intelligence",
+      "url": "https://orkas.ai/?source=gh_oss_applife",
+      "github": "Orkas-AI/Orkas",
+      "alternative_to": "ChatGPT Projects",
+      "platforms": [
+        "Win",
+        "Mac",
+        "Linux (source build)"
+      ],
+      "license": "MIT (desktop core)",
+      "open_core": true,
+      "best_for": "Local project workspaces that coordinate AI agents around files and tasks",
+      "migration": "Medium",
+      "stars": 7687,
+      "last_pushed": "2026-12-02",
+      "status": "Active",
+      "github_license": "MIT",
+      "last_release": "2026-11-26",
+      "latest_tag": "v2026.11.26",
+      "link_ok": true
+    },
+    {
       "id": "whisper-cpp",
       "name": "whisper.cpp",
       "category": "artificial-intelligence",

@@ -16,6 +16,7 @@ Local AI runtimes, inference servers, and self-hosted chat interfaces let indivi
 | [ComfyUI](https://www.comfy.org/) | Midjourney, Adobe Firefly | Win, Mac, Linux, Web | GPL-3.0 | 149.4k | 2026-11-18 | Active | Medium | Node-based image and video diffusion workflows |
 | [LocalAI](https://localai.io/) | OpenAI API | Linux, Mac, Win | MIT | 50.6k | 2026-11-30 | Active | Low | Drop-in local REST API for text, audio, and image models |
 | [AnythingLLM](https://anythingllm.com/) | ChatGPT Team, Custom GPTs | Win, Mac, Linux, Web | MIT | 68.8k | 2026-11-17 | Active | Low | Desktop and server RAG workspaces over local documents |
+| [Orkas](https://orkas.ai/?source=gh_oss_applife) | ChatGPT Projects | Win, Mac, Linux (source build) | MIT (desktop core) * | 7.7k | 2026-11-26 | Active | Medium | Local project workspaces that coordinate AI agents around files and tasks |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Commercial speech-to-text APIs | Win, Mac, Linux | MIT | 55.7k | 2026-11-23 | Active | Low | Fast offline audio transcription on CPU or Apple Silicon |
 <!-- END:CATEGORY_TABLE -->
 

@@ -3,7 +3,7 @@
 A curated directory of the best open-source software organized by category, platform, license, commercial alternative, and migration difficulty. Every project listed here publishes its source code under an open-source license, and open-core editions are marked explicitly so you know what is free to self-host and what requires a paid tier.
 
 <!-- START:STATS -->
-Catalog size: 115 open-source projects across 16 categories (30 use an open-core model, marked with `*` in the license column). Last automated sync: 2026-11-30.
+Catalog size: 116 open-source projects across 16 categories (31 use an open-core model, marked with `*` in the license column). Last automated sync: 2026-11-30.
 <!-- END:STATS -->
 
 ## Popular commercial software and open-source alternatives
@@ -36,7 +36,7 @@ If you want a fast starting point before browsing the full OSS software catalog,
 - [Audio Editing](#audio-editing) (6)
 - [CRM](#crm) (7)
 - [Project Management](#project-management) (8)
-- [Artificial Intelligence](#artificial-intelligence) (8)
+- [Artificial Intelligence](#artificial-intelligence) (9)
 - [Development](#development) (10)
 - [Password Managers](#password-managers) (6)
 - [Analytics](#analytics) (7)
@@ -152,6 +152,7 @@ Local LLM runners, chat interfaces, inference servers, and image generation pipe
 | [ComfyUI](https://www.comfy.org/) | Midjourney, Adobe Firefly | Win, Mac, Linux, Web | GPL-3.0 | 149.4k | Active | Medium | Node-based image and video diffusion workflows |
 | [LocalAI](https://localai.io/) | OpenAI API | Linux, Mac, Win | MIT | 50.6k | Active | Low | Drop-in local REST API for text, audio, and image models |
 | [AnythingLLM](https://anythingllm.com/) | ChatGPT Team, Custom GPTs | Win, Mac, Linux, Web | MIT | 68.8k | Active | Low | Desktop and server RAG workspaces over local documents |
+| [Orkas](https://orkas.ai/?source=gh_oss_applife) | ChatGPT Projects | Win, Mac, Linux (source build) | MIT (desktop core) * | 7.7k | Active | Medium | Local project workspaces that coordinate AI agents around files and tasks |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Commercial speech-to-text APIs | Win, Mac, Linux | MIT | 55.7k | Active | Low | Fast offline audio transcription on CPU or Apple Silicon |
 
 ### Development
