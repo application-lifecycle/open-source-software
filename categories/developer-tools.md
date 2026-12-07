@@ -9,15 +9,15 @@ Open-source code editors, self-hosted Git forges, API clients, and SQL workspace
 <!-- START:CATEGORY_TABLE -->
 | Software | Alternative to | Platform | License | Stars | Last release | Activity | Migration | Best for |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [VSCodium](https://vscodium.com/) | Visual Studio Code | Win, Mac, Linux | MIT | 34.3k | 2026-10-28 | Active | Low | VS Code binary builds without Microsoft telemetry |
-| [Eclipse IDE](https://www.eclipse.org/) | IntelliJ IDEA | Win, Mac, Linux | EPL-2.0 | 172 | 2026-11-29 | Active | Medium | Enterprise Java, C/C++, and embedded development |
-| [Neovim](https://neovim.io/) | Sublime Text, VS Code | Win, Mac, Linux | Apache-2.0 | 104.0k | 2026-10-09 | Active | High | Keyboard-driven terminal editor with Lua plugins and LSP |
-| [Zed](https://zed.dev/) | VS Code, Sublime Text | Mac, Linux, Win | GPL-3.0 / Apache-2.0 * | 96.1k | 2026-11-25 | Active | Low | GPU-accelerated code editing written in Rust |
+| [VSCodium](https://vscodium.com/) | Visual Studio Code | Win, Mac, Linux | MIT | 34.4k | 2026-10-28 | Active | Low | VS Code binary builds without Microsoft telemetry |
+| [Eclipse IDE](https://www.eclipse.org/) | IntelliJ IDEA | Win, Mac, Linux | EPL-2.0 | 172 | 2026-12-07 | Active | Medium | Enterprise Java, C/C++, and embedded development |
+| [Neovim](https://neovim.io/) | Sublime Text, VS Code | Win, Mac, Linux | Apache-2.0 | 104.3k | 2026-12-01 | Active | High | Keyboard-driven terminal editor with Lua plugins and LSP |
+| [Zed](https://zed.dev/) | VS Code, Sublime Text | Mac, Linux, Win | GPL-3.0 / Apache-2.0 * | 96.5k | 2026-12-02 | Active | Low | GPU-accelerated code editing written in Rust |
 | [GitLab CE](https://about.gitlab.com/) | GitHub Enterprise, Bitbucket | Web | MIT (Community Edition) * | - | - | Active | Medium | All-in-one self-hosted Git, CI/CD, and container registry |
-| [Gitea](https://about.gitea.com/) | GitHub, Bitbucket | Web | MIT * | 59.4k | 2026-11-15 | Active | Low | Lightweight Go-based Git forge with built-in Actions |
+| [Gitea](https://about.gitea.com/) | GitHub, Bitbucket | Web | MIT * | 59.5k | 2026-11-15 | Active | Low | Lightweight Go-based Git forge with built-in Actions |
 | [Forgejo](https://forgejo.org/) | GitHub, GitLab | Web | GPL-3.0 | - | - | Active | Low | Community-governed self-hosted Git forge forked from Gitea |
-| [Bruno](https://www.usebruno.com/) | Postman, Insomnia | Win, Mac, Linux | MIT * | 48.7k | 2026-11-24 | Active | Low | Offline-first API client storing collections in Git |
-| [Hoppscotch](https://hoppscotch.io/) | Postman | Web, Win, Mac, Linux | MIT * | 81.0k | 2026-11-30 | Active | Low | Fast browser and desktop REST, GraphQL, and WebSocket testing |
+| [Bruno](https://www.usebruno.com/) | Postman, Insomnia | Win, Mac, Linux | MIT * | 48.8k | 2026-11-24 | Active | Low | Offline-first API client storing collections in Git |
+| [Hoppscotch](https://hoppscotch.io/) | Postman | Web, Win, Mac, Linux | MIT * | 81.1k | 2026-11-30 | Active | Low | Fast browser and desktop REST, GraphQL, and WebSocket testing |
 | [DBeaver Community](https://dbeaver.io/) | DataGrip, Navicat | Win, Mac, Linux | Apache-2.0 (Community) * | 52.6k | 2026-11-30 | Active | Low | Universal SQL client supporting dozens of database engines |
 <!-- END:CATEGORY_TABLE -->
 

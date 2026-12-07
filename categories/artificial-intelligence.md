@@ -9,14 +9,14 @@ Local AI runtimes, inference servers, and self-hosted chat interfaces let indivi
 <!-- START:CATEGORY_TABLE -->
 | Software | Alternative to | Platform | License | Stars | Last release | Activity | Migration | Best for |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Ollama](https://ollama.com/) | OpenAI API, LM Studio | Win, Mac, Linux | MIT | 188.6k | 2026-11-26 | Active | Low | Running open-weight LLMs locally via CLI and HTTP API |
-| [Open WebUI](https://openwebui.com/) | ChatGPT Web UI | Web | Open WebUI License (BSD-3-Clause based) * | 159.9k | 2026-11-25 | Active | Low | Self-hosted chat interface for Ollama and OpenAI-compatible APIs |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | Proprietary LLM runtimes | Win, Mac, Linux | MIT | 136.8k | 2026-11-26 | Active | Medium | Low-overhead C/C++ inference for quantized GGUF models |
-| [vLLM](https://vllm.ai/) | Proprietary LLM serving platforms | Linux | Apache-2.0 | 97.9k | 2026-11-16 | Active | Medium | High-throughput GPU model serving with PagedAttention |
-| [ComfyUI](https://www.comfy.org/) | Midjourney, Adobe Firefly | Win, Mac, Linux, Web | GPL-3.0 | 149.4k | 2026-11-18 | Active | Medium | Node-based image and video diffusion workflows |
-| [LocalAI](https://localai.io/) | OpenAI API | Linux, Mac, Win | MIT | 50.6k | 2026-11-30 | Active | Low | Drop-in local REST API for text, audio, and image models |
-| [AnythingLLM](https://anythingllm.com/) | ChatGPT Team, Custom GPTs | Win, Mac, Linux, Web | MIT | 68.8k | 2026-11-17 | Active | Low | Desktop and server RAG workspaces over local documents |
-| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Commercial speech-to-text APIs | Win, Mac, Linux | MIT | 55.7k | 2026-11-23 | Active | Low | Fast offline audio transcription on CPU or Apple Silicon |
+| [Ollama](https://ollama.com/) | OpenAI API, LM Studio | Win, Mac, Linux | MIT | 189.5k | 2026-12-04 | Active | Low | Running open-weight LLMs locally via CLI and HTTP API |
+| [Open WebUI](https://openwebui.com/) | ChatGPT Web UI | Web | Open WebUI License (BSD-3-Clause based) * | 160.5k | 2026-11-25 | Active | Low | Self-hosted chat interface for Ollama and OpenAI-compatible APIs |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | Proprietary LLM runtimes | Win, Mac, Linux | MIT | 138.0k | 2026-12-04 | Active | Medium | Low-overhead C/C++ inference for quantized GGUF models |
+| [vLLM](https://vllm.ai/) | Proprietary LLM serving platforms | Linux | Apache-2.0 | 98.4k | 2026-11-16 | Active | Medium | High-throughput GPU model serving with PagedAttention |
+| [ComfyUI](https://www.comfy.org/) | Midjourney, Adobe Firefly | Win, Mac, Linux, Web | GPL-3.0 | 150.4k | 2026-12-02 | Active | Medium | Node-based image and video diffusion workflows |
+| [LocalAI](https://localai.io/) | OpenAI API | Linux, Mac, Win | MIT | 50.7k | 2026-12-05 | Active | Low | Drop-in local REST API for text, audio, and image models |
+| [AnythingLLM](https://anythingllm.com/) | ChatGPT Team, Custom GPTs | Win, Mac, Linux, Web | MIT | 69.0k | 2026-11-17 | Active | Low | Desktop and server RAG workspaces over local documents |
+| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Commercial speech-to-text APIs | Win, Mac, Linux | MIT | 56.0k | 2026-11-23 | Active | Low | Fast offline audio transcription on CPU or Apple Silicon |
 <!-- END:CATEGORY_TABLE -->
 
 ## Choosing a local AI stack
