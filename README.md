@@ -3,7 +3,7 @@
 A curated directory of the best open-source software organized by category, platform, license, commercial alternative, and migration difficulty. Every project listed here publishes its source code under an open-source license, and open-core editions are marked explicitly so you know what is free to self-host and what requires a paid tier.
 
 <!-- START:STATS -->
-Catalog size: 115 open-source projects across 16 categories (30 use an open-core model, marked with `*` in the license column). Last automated sync: 2026-12-21.
+Catalog size: 115 open-source projects across 16 categories (30 use an open-core model, marked with `*` in the license column). Last automated sync: 2026-12-28.
 <!-- END:STATS -->
 
 ## Popular commercial software and open-source alternatives
@@ -59,14 +59,14 @@ Document suites, note-taking apps, email clients, and collaborative workspaces. 
 
 | Software | Alternative to | Platform | License | Stars | Activity | Migration | Best for |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [LibreOffice](https://www.libreoffice.org/) | Microsoft Office | Win, Mac, Linux | MPL-2.0 | 4.8k | Active | Low | Full desktop office suite (Writer, Calc, Impress) |
+| [LibreOffice](https://www.libreoffice.org/) | Microsoft Office | Win, Mac, Linux | MPL-2.0 | 4.9k | Active | Low | Full desktop office suite (Writer, Calc, Impress) |
 | [ONLYOFFICE Docs](https://www.onlyoffice.com/) | Microsoft 365, Google Docs | Web, Win, Mac, Linux | AGPL-3.0 (Community) * | 7.2k | Active | Low | Collaborative DOCX, XLSX, and PPTX editing |
 | [CryptPad](https://cryptpad.org/) | Google Workspace | Web | AGPL-3.0 | 8.2k | Active | Medium | End-to-end encrypted real-time collaboration |
 | [Collabora Online](https://www.collaboraonline.com/) | Microsoft 365 Online | Web | MPL-2.0 * | 3.4k | Active | Medium | Browser-based LibreOffice integrated with Nextcloud |
-| [Logseq](https://logseq.com/) | Roam Research, Notion | Win, Mac, Linux, Mobile | AGPL-3.0 | 46.0k | Active | Medium | Local-first Markdown outliner and knowledge base |
-| [Joplin](https://joplinapp.org/) | Evernote | Win, Mac, Linux, Mobile | AGPL-3.0 | 57.7k | Active | Low | Encrypted Markdown notebooks with multi-device sync |
-| [AppFlowy](https://appflowy.io/) | Notion | Win, Mac, Linux, Mobile | AGPL-3.0 * | 80.7k | Active | Medium | Self-hosted docs, wikis, and lightweight databases |
-| [Thunderbird](https://www.thunderbird.net/) | Microsoft Outlook | Win, Mac, Linux, Android | MPL-2.0 | 294 | Active | Low | Desktop email, calendar, and RSS client |
+| [Logseq](https://logseq.com/) | Roam Research, Notion | Win, Mac, Linux, Mobile | AGPL-3.0 | 46.1k | Active | Medium | Local-first Markdown outliner and knowledge base |
+| [Joplin](https://joplinapp.org/) | Evernote | Win, Mac, Linux, Mobile | AGPL-3.0 | 57.9k | Active | Low | Encrypted Markdown notebooks with multi-device sync |
+| [AppFlowy](https://appflowy.io/) | Notion | Win, Mac, Linux, Mobile | AGPL-3.0 * | 81.0k | Active | Medium | Self-hosted docs, wikis, and lightweight databases |
+| [Thunderbird](https://www.thunderbird.net/) | Microsoft Outlook | Win, Mac, Linux, Android | MPL-2.0 | 305 | Active | Low | Desktop email, calendar, and RSS client |
 
 ### Design & Graphics
 
@@ -76,12 +76,12 @@ Raster editors, vector graphics tools, UI prototyping, RAW photo editors, and de
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [GIMP](https://www.gimp.org/) | Adobe Photoshop | Win, Mac, Linux | GPL-3.0 | - | Active | Medium | Raster photo editing and image manipulation |
 | [Inkscape](https://inkscape.org/) | Adobe Illustrator | Win, Mac, Linux | GPL-2.0 | - | Active | Low | SVG vector illustration and logo design |
-| [Krita](https://krita.org/) | Corel Painter, Clip Studio Paint | Win, Mac, Linux, Android | GPL-3.0 | 11.0k | Active | Low | Digital painting, concept art, and 2D animation |
-| [Penpot](https://penpot.app/) | Figma | Web | MPL-2.0 | 63.7k | Active | Medium | Collaborative UI/UX design with native CSS Grid and Flexbox |
-| [Darktable](https://www.darktable.org/) | Adobe Lightroom | Win, Mac, Linux | GPL-3.0 | 13.7k | Active | Medium | Non-destructive RAW photography workflow |
-| [Scribus](https://www.scribus.net/) | Adobe InDesign | Win, Mac, Linux | GPL-2.0 | 670 | Active | High | Print page layout, CMYK brochures, and PDF publishing |
-| [RawTherapee](https://www.rawtherapee.com/) | Adobe Camera Raw | Win, Mac, Linux | GPL-3.0 | 4.3k | Active | Medium | Detailed RAW color grading and lens correction |
-| [Excalidraw](https://excalidraw.com/) | Miro, Lucidchart | Web | MIT * | 137.8k | Active | Low | Hand-drawn style architecture diagrams and whiteboarding |
+| [Krita](https://krita.org/) | Corel Painter, Clip Studio Paint | Win, Mac, Linux, Android | GPL-3.0 | 11.1k | Active | Low | Digital painting, concept art, and 2D animation |
+| [Penpot](https://penpot.app/) | Figma | Web | MPL-2.0 | 63.9k | Active | Medium | Collaborative UI/UX design with native CSS Grid and Flexbox |
+| [Darktable](https://www.darktable.org/) | Adobe Lightroom | Win, Mac, Linux | GPL-3.0 | 13.9k | Active | Medium | Non-destructive RAW photography workflow |
+| [Scribus](https://www.scribus.net/) | Adobe InDesign | Win, Mac, Linux | GPL-2.0 | 673 | Active | High | Print page layout, CMYK brochures, and PDF publishing |
+| [RawTherapee](https://www.rawtherapee.com/) | Adobe Camera Raw | Win, Mac, Linux | GPL-3.0 | 4.4k | Active | Medium | Detailed RAW color grading and lens correction |
+| [Excalidraw](https://excalidraw.com/) | Miro, Lucidchart | Web | MIT * | 138.2k | Active | Low | Hand-drawn style architecture diagrams and whiteboarding |
 
 ### Video Editing
 
@@ -90,12 +90,12 @@ Non-linear video editors, screen recorders, streaming tools, and media transcode
 | Software | Alternative to | Platform | License | Stars | Activity | Migration | Best for |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Kdenlive](https://kdenlive.org/) | Adobe Premiere Pro | Win, Mac, Linux | GPL-3.0 | 6.4k | Active | Medium | Multi-track video editing with proxy clips and keyframing |
-| [Shotcut](https://www.shotcut.org/) | iMovie, Filmora | Win, Mac, Linux | GPL-3.0 | 16.0k | Active | Low | Cross-platform timeline video editing without format import |
+| [Shotcut](https://www.shotcut.org/) | iMovie, Filmora | Win, Mac, Linux | GPL-3.0 | 16.1k | Active | Low | Cross-platform timeline video editing without format import |
 | [OpenShot](https://www.openshot.org/) | iMovie, Camtasia | Win, Mac, Linux | GPL-3.0 | 7.0k | Active | Low | Beginner-friendly cuts, titles, and simple transitions |
-| [LosslessCut](https://mifi.no/losslesscut/) | QuickTime Pro, Premiere Trim | Win, Mac, Linux | GPL-2.0 | 47.4k | Active | Low | Instant lossless video and audio trimming without re-encoding |
-| [OBS Studio](https://obsproject.com/) | XSplit, Wirecast | Win, Mac, Linux | GPL-2.0 | 81.4k | Active | Low | Live streaming, screen capture, and virtual cameras |
-| [HandBrake](https://handbrake.fr/) | Adobe Media Encoder | Win, Mac, Linux | GPL-2.0 | 25.5k | Active | Low | Batch video compression and format conversion |
-| [FFmpeg](https://ffmpeg.org/) | Commercial media transcoders | Win, Mac, Linux | LGPL-2.1 / GPL-2.0 | 70.1k | Active | High | Scriptable CLI audio and video processing pipelines |
+| [LosslessCut](https://mifi.no/losslesscut/) | QuickTime Pro, Premiere Trim | Win, Mac, Linux | GPL-2.0 | 47.7k | Active | Low | Instant lossless video and audio trimming without re-encoding |
+| [OBS Studio](https://obsproject.com/) | XSplit, Wirecast | Win, Mac, Linux | GPL-2.0 | 81.9k | Active | Low | Live streaming, screen capture, and virtual cameras |
+| [HandBrake](https://handbrake.fr/) | Adobe Media Encoder | Win, Mac, Linux | GPL-2.0 | 25.6k | Active | Low | Batch video compression and format conversion |
+| [FFmpeg](https://ffmpeg.org/) | Commercial media transcoders | Win, Mac, Linux | LGPL-2.1 / GPL-2.0 | 70.9k | Active | High | Scriptable CLI audio and video processing pipelines |
 
 ### Audio Editing
 
@@ -103,11 +103,11 @@ Digital audio workstations, waveform editors, music notation software, and DJ de
 
 | Software | Alternative to | Platform | License | Stars | Activity | Migration | Best for |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Audacity](https://www.audacityteam.org/) | Adobe Audition | Win, Mac, Linux | GPL-3.0 | 19.4k | Active | Low | Podcast recording, noise reduction, and quick waveform edits |
-| [Ardour](https://ardour.org/) | Pro Tools, Logic Pro | Win, Mac, Linux | GPL-2.0 | 5.5k | Active | High | Multi-track studio recording, mixing, and mastering |
+| [Audacity](https://www.audacityteam.org/) | Adobe Audition | Win, Mac, Linux | GPL-3.0 | 19.5k | Active | Low | Podcast recording, noise reduction, and quick waveform edits |
+| [Ardour](https://ardour.org/) | Pro Tools, Logic Pro | Win, Mac, Linux | GPL-2.0 | 5.6k | Active | High | Multi-track studio recording, mixing, and mastering |
 | [LMMS](https://lmms.io/) | FL Studio | Win, Mac, Linux | GPL-2.0 | 10.9k | Active | Medium | Beat making, synthesizer sequencing, and electronic music |
 | [Tenacity](https://tenacityaudio.org/) | Adobe Audition | Win, Mac, Linux | GPL-2.0 | - | Active | Low | Privacy-focused Audacity fork without telemetry |
-| [MuseScore](https://musescore.org/) | Sibelius, Finale | Win, Mac, Linux | GPL-3.0 | 15.6k | Active | Low | Sheet music composition and MusicXML engraving |
+| [MuseScore](https://musescore.org/) | Sibelius, Finale | Win, Mac, Linux | GPL-3.0 | 15.7k | Active | Low | Sheet music composition and MusicXML engraving |
 | [Mixxx](https://mixxx.org/) | Serato DJ, Traktor | Win, Mac, Linux | GPL-2.0 | 7.6k | Active | Low | Live DJ mixing with MIDI controller support |
 
 ### CRM
@@ -116,10 +116,10 @@ Customer relationship management platforms for sales pipelines, support teams, a
 
 | Software | Alternative to | Platform | License | Stars | Activity | Migration | Best for |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Twenty](https://twenty.com/) | Salesforce, HubSpot | Web | AGPL-3.0 * | 62.5k | Active | Medium | Modern CRM with custom objects, Kanban views, and GraphQL API |
-| [EspoCRM](https://www.espocrm.com/) | Salesforce, Zoho CRM | Web | AGPL-3.0 * | 3.7k | Active | Medium | Lightweight B2B CRM for sales, leads, and email sync |
+| [Twenty](https://twenty.com/) | Salesforce, HubSpot | Web | AGPL-3.0 * | 62.9k | Active | Medium | Modern CRM with custom objects, Kanban views, and GraphQL API |
+| [EspoCRM](https://www.espocrm.com/) | Salesforce, Zoho CRM | Web | AGPL-3.0 * | 3.8k | Active | Medium | Lightweight B2B CRM for sales, leads, and email sync |
 | [SuiteCRM](https://suitecrm.com/) | Salesforce Enterprise | Web | AGPL-3.0 | 5.9k | Active | High | Enterprise-scale CRM with quotes, contracts, and workflows |
-| [Monica](https://www.monicahq.com/) | Clay, Dex | Web | AGPL-3.0 | 26.1k | Active | Low | Personal CRM for tracking relationships, notes, and reminders |
+| [Monica](https://www.monicahq.com/) | Clay, Dex | Web | AGPL-3.0 | 26.2k | Active | Low | Personal CRM for tracking relationships, notes, and reminders |
 | [Frappe CRM](https://frappe.io/crm) | HubSpot, Pipedrive | Web | AGPL-3.0 | 4.2k | Active | Medium | Clean deal pipeline that connects natively to ERPNext |
 | [Krayin CRM](https://krayincrm.com/) | Pipedrive, Zoho CRM | Web | MIT | 24.4k | Active | Medium | Laravel-based CRM for small and mid-sized teams |
 | [Dolibarr](https://www.dolibarr.org/) | Salesforce, NetSuite | Web | GPL-3.0 | 8.0k | Active | High | Combined CRM and ERP for SMEs and freelancers |
@@ -130,12 +130,12 @@ Issue trackers, Kanban boards, sprint planners, and portfolio management tools.
 
 | Software | Alternative to | Platform | License | Stars | Activity | Migration | Best for |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [OpenProject](https://www.openproject.org/) | Microsoft Project, Jira | Web | GPL-3.0 (Community) * | 18.5k | Active | Medium | Gantt charts, agile boards, and enterprise project portfolios |
+| [OpenProject](https://www.openproject.org/) | Microsoft Project, Jira | Web | GPL-3.0 (Community) * | 18.6k | Active | Medium | Gantt charts, agile boards, and enterprise project portfolios |
 | [Taiga](https://taiga.io/) | Jira, Trello | Web | MPL-2.0 | 859 | Active | Low | Scrum and Kanban workflows for cross-functional product teams |
-| [Plane](https://plane.so/) | Jira, Linear | Web | AGPL-3.0 (Community) * | 64.5k | Active | Low | Fast issue tracking, sprint cycles, and roadmap modules |
-| [Leantime](https://leantime.io/) | Asana, Monday.com | Web | AGPL-3.0 * | 12.2k | Active | Low | Goal-oriented project planning for non-technical teams |
+| [Plane](https://plane.so/) | Jira, Linear | Web | AGPL-3.0 (Community) * | 64.8k | Active | Low | Fast issue tracking, sprint cycles, and roadmap modules |
+| [Leantime](https://leantime.io/) | Asana, Monday.com | Web | AGPL-3.0 * | 12.3k | Active | Low | Goal-oriented project planning for non-technical teams |
 | [Redmine](https://www.redmine.org/) | Jira | Web | GPL-2.0 | 6.1k | Active | Medium | Long-running issue tracking with per-project wikis and time logs |
-| [Vikunja](https://vikunja.io/) | Todoist, Trello | Web, Win, Mac, Linux, Mobile | AGPL-3.0 | 6.4k | Active | Low | Self-hosted task lists, Kanban boards, and Gantt views |
+| [Vikunja](https://vikunja.io/) | Todoist, Trello | Web, Win, Mac, Linux, Mobile | AGPL-3.0 | 6.5k | Active | Low | Self-hosted task lists, Kanban boards, and Gantt views |
 | [Planka](https://planka.app/) | Trello | Web | AGPL-3.0 | 12.8k | Active | Low | Minimal real-time Kanban boards with simple Docker setup |
 | [Focalboard](https://github.com/mattermost-community/focalboard) | Trello, Notion Boards | Web, Win, Mac, Linux | MIT | 26.6k | Maintained | Low | Self-hosted boards, tables, and personal project templates |
 
@@ -145,14 +145,14 @@ Local LLM runners, chat interfaces, inference servers, and image generation pipe
 
 | Software | Alternative to | Platform | License | Stars | Activity | Migration | Best for |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Ollama](https://ollama.com/) | OpenAI API, LM Studio | Win, Mac, Linux | MIT | 190.9k | Active | Low | Running open-weight LLMs locally via CLI and HTTP API |
-| [Open WebUI](https://openwebui.com/) | ChatGPT Web UI | Web | Open WebUI License (BSD-3-Clause based) * | 161.6k | Active | Low | Self-hosted chat interface for Ollama and OpenAI-compatible APIs |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | Proprietary LLM runtimes | Win, Mac, Linux | MIT | 140.1k | Active | Medium | Low-overhead C/C++ inference for quantized GGUF models |
-| [vLLM](https://vllm.ai/) | Proprietary LLM serving platforms | Linux | Apache-2.0 | 99.3k | Active | Medium | High-throughput GPU model serving with PagedAttention |
-| [ComfyUI](https://www.comfy.org/) | Midjourney, Adobe Firefly | Win, Mac, Linux, Web | GPL-3.0 | 152.3k | Active | Medium | Node-based image and video diffusion workflows |
-| [LocalAI](https://localai.io/) | OpenAI API | Linux, Mac, Win | MIT | 51.0k | Active | Low | Drop-in local REST API for text, audio, and image models |
-| [AnythingLLM](https://anythingllm.com/) | ChatGPT Team, Custom GPTs | Win, Mac, Linux, Web | MIT | 69.5k | Active | Low | Desktop and server RAG workspaces over local documents |
-| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Commercial speech-to-text APIs | Win, Mac, Linux | MIT | 56.3k | Active | Low | Fast offline audio transcription on CPU or Apple Silicon |
+| [Ollama](https://ollama.com/) | OpenAI API, LM Studio | Win, Mac, Linux | MIT | 191.7k | Active | Low | Running open-weight LLMs locally via CLI and HTTP API |
+| [Open WebUI](https://openwebui.com/) | ChatGPT Web UI | Web | Open WebUI License (BSD-3-Clause based) * | 162.3k | Active | Low | Self-hosted chat interface for Ollama and OpenAI-compatible APIs |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | Proprietary LLM runtimes | Win, Mac, Linux | MIT | 141.1k | Active | Medium | Low-overhead C/C++ inference for quantized GGUF models |
+| [vLLM](https://vllm.ai/) | Proprietary LLM serving platforms | Linux | Apache-2.0 | 99.8k | Active | Medium | High-throughput GPU model serving with PagedAttention |
+| [ComfyUI](https://www.comfy.org/) | Midjourney, Adobe Firefly | Win, Mac, Linux, Web | GPL-3.0 | 153.6k | Active | Medium | Node-based image and video diffusion workflows |
+| [LocalAI](https://localai.io/) | OpenAI API | Linux, Mac, Win | MIT | 51.2k | Active | Low | Drop-in local REST API for text, audio, and image models |
+| [AnythingLLM](https://anythingllm.com/) | ChatGPT Team, Custom GPTs | Win, Mac, Linux, Web | MIT | 69.7k | Active | Low | Desktop and server RAG workspaces over local documents |
+| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Commercial speech-to-text APIs | Win, Mac, Linux | MIT | 56.5k | Active | Low | Fast offline audio transcription on CPU or Apple Silicon |
 
 ### Development
 
@@ -162,12 +162,12 @@ Code editors, IDEs, self-hosted Git platforms, API clients, and database GUIs. S
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [VSCodium](https://vscodium.com/) | Visual Studio Code | Win, Mac, Linux | MIT | 34.6k | Active | Low | VS Code binary builds without Microsoft telemetry |
 | [Eclipse IDE](https://www.eclipse.org/) | IntelliJ IDEA | Win, Mac, Linux | EPL-2.0 | 176 | Active | Medium | Enterprise Java, C/C++, and embedded development |
-| [Neovim](https://neovim.io/) | Sublime Text, VS Code | Win, Mac, Linux | Apache-2.0 | 104.5k | Active | High | Keyboard-driven terminal editor with Lua plugins and LSP |
-| [Zed](https://zed.dev/) | VS Code, Sublime Text | Mac, Linux, Win | GPL-3.0 / Apache-2.0 * | 97.4k | Active | Low | GPU-accelerated code editing written in Rust |
+| [Neovim](https://neovim.io/) | Sublime Text, VS Code | Win, Mac, Linux | Apache-2.0 | 104.6k | Active | High | Keyboard-driven terminal editor with Lua plugins and LSP |
+| [Zed](https://zed.dev/) | VS Code, Sublime Text | Mac, Linux, Win | GPL-3.0 / Apache-2.0 * | 97.7k | Active | Low | GPU-accelerated code editing written in Rust |
 | [GitLab CE](https://about.gitlab.com/) | GitHub Enterprise, Bitbucket | Web | MIT (Community Edition) * | - | Active | Medium | All-in-one self-hosted Git, CI/CD, and container registry |
-| [Gitea](https://about.gitea.com/) | GitHub, Bitbucket | Web | MIT * | 59.7k | Active | Low | Lightweight Go-based Git forge with built-in Actions |
+| [Gitea](https://about.gitea.com/) | GitHub, Bitbucket | Web | MIT * | 59.9k | Active | Low | Lightweight Go-based Git forge with built-in Actions |
 | [Forgejo](https://forgejo.org/) | GitHub, GitLab | Web | GPL-3.0 | - | Active | Low | Community-governed self-hosted Git forge forked from Gitea |
-| [Bruno](https://www.usebruno.com/) | Postman, Insomnia | Win, Mac, Linux | MIT * | 48.9k | Active | Low | Offline-first API client storing collections in Git |
+| [Bruno](https://www.usebruno.com/) | Postman, Insomnia | Win, Mac, Linux | MIT * | 49.0k | Active | Low | Offline-first API client storing collections in Git |
 | [Hoppscotch](https://hoppscotch.io/) | Postman | Web, Win, Mac, Linux | MIT * | 81.2k | Active | Low | Fast browser and desktop REST, GraphQL, and WebSocket testing |
 | [DBeaver Community](https://dbeaver.io/) | DataGrip, Navicat | Win, Mac, Linux | Apache-2.0 (Community) * | 52.8k | Active | Low | Universal SQL client supporting dozens of database engines |
 
@@ -177,9 +177,9 @@ Encrypted password vaults for individuals, families, and self-hosted engineering
 
 | Software | Alternative to | Platform | License | Stars | Activity | Migration | Best for |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [KeePassXC](https://keepassxc.org/) | 1Password, LastPass | Win, Mac, Linux | GPL-3.0 | 30.8k | Active | Low | Offline local KDBX vault with browser autofill and SSH agent |
-| [Bitwarden](https://bitwarden.com/) | 1Password, Dashlane | Web, Win, Mac, Linux, Mobile | GPL-3.0 / AGPL-3.0 * | 14.5k | Active | Low | Cross-device cloud or self-hosted password management |
-| [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | Bitwarden Server, 1Password Teams | Web | AGPL-3.0 | 73.0k | Active | Low | Low-memory Rust backend compatible with official Bitwarden clients |
+| [KeePassXC](https://keepassxc.org/) | 1Password, LastPass | Win, Mac, Linux | GPL-3.0 | 30.9k | Active | Low | Offline local KDBX vault with browser autofill and SSH agent |
+| [Bitwarden](https://bitwarden.com/) | 1Password, Dashlane | Web, Win, Mac, Linux, Mobile | GPL-3.0 / AGPL-3.0 * | 14.6k | Active | Low | Cross-device cloud or self-hosted password management |
+| [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | Bitwarden Server, 1Password Teams | Web | AGPL-3.0 | 73.4k | Active | Low | Low-memory Rust backend compatible with official Bitwarden clients |
 | [Passbolt](https://www.passbolt.com/) | 1Password Business | Web, Mobile | AGPL-3.0 (Community) * | 6.3k | Active | Medium | OpenPGP-based team credential sharing and auditing |
 | [pass](https://www.passwordstore.org/) | 1Password CLI | Linux, Mac | GPL-2.0 | - | Active | Medium | Unix-style GPG-encrypted password files synced via Git |
 | [KeePassDX](https://www.keepassdx.com/) | 1Password Mobile | Android | GPL-3.0 | 8.0k | Active | Low | Offline KeePass vault manager on Android with autofill |
@@ -191,11 +191,11 @@ Privacy-focused web analytics, product analytics, and business intelligence dash
 | Software | Alternative to | Platform | License | Stars | Activity | Migration | Best for |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Matomo](https://matomo.org/) | Google Analytics | Web | GPL-3.0 * | 22.1k | Active | Medium | Full-featured self-hosted web analytics with 100% data ownership |
-| [Metabase](https://www.metabase.com/) | Tableau, Power BI | Web | AGPL-3.0 (OSS) * | 51.0k | Active | Low | Self-service SQL and visual BI dashboards for product teams |
+| [Metabase](https://www.metabase.com/) | Tableau, Power BI | Web | AGPL-3.0 (OSS) * | 51.2k | Active | Low | Self-service SQL and visual BI dashboards for product teams |
 | [Plausible Analytics](https://plausible.io/) | Google Analytics | Web | AGPL-3.0 | 30.2k | Active | Low | Lightweight cookie-free web analytics under 1 KB script size |
-| [Umami](https://umami.is/) | Google Analytics | Web | MIT | 40.9k | Active | Low | Simple privacy-friendly site analytics running on PostgreSQL |
-| [Apache Superset](https://superset.apache.org/) | Tableau, Looker | Web | Apache-2.0 | 76.0k | Active | High | Enterprise data exploration and SQL-based BI charts |
-| [PostHog](https://posthog.com/) | Mixpanel, Amplitude | Web | MIT (FOSS) * | 41.7k | Active | Medium | Product analytics, session replay, and feature flags |
+| [Umami](https://umami.is/) | Google Analytics | Web | MIT | 41.1k | Active | Low | Simple privacy-friendly site analytics running on PostgreSQL |
+| [Apache Superset](https://superset.apache.org/) | Tableau, Looker | Web | Apache-2.0 | 76.2k | Active | High | Enterprise data exploration and SQL-based BI charts |
+| [PostHog](https://posthog.com/) | Mixpanel, Amplitude | Web | MIT (FOSS) * | 41.8k | Active | Medium | Product analytics, session replay, and feature flags |
 | [Lightdash](https://www.lightdash.com/) | Looker | Web | MIT * | 6.3k | Active | Medium | BI platform built directly on top of dbt models |
 
 ### Cloud Storage
@@ -204,12 +204,12 @@ Self-hosted file sync, photo libraries, and peer-to-peer folder synchronization.
 
 | Software | Alternative to | Platform | License | Stars | Activity | Migration | Best for |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Nextcloud](https://nextcloud.com/) | Google Drive, Dropbox | Web, Win, Mac, Linux, Mobile | AGPL-3.0 | 37.9k | Active | Medium | Self-hosted file sync, calendar, contacts, and groupware |
-| [Syncthing](https://syncthing.net/) | Dropbox, Resilio Sync | Win, Mac, Linux, Android | MPL-2.0 | 91.9k | Active | Low | Continuous peer-to-peer folder sync without a central server |
+| [Nextcloud](https://nextcloud.com/) | Google Drive, Dropbox | Web, Win, Mac, Linux, Mobile | AGPL-3.0 | 38.1k | Active | Medium | Self-hosted file sync, calendar, contacts, and groupware |
+| [Syncthing](https://syncthing.net/) | Dropbox, Resilio Sync | Win, Mac, Linux, Android | MPL-2.0 | 92.3k | Active | Low | Continuous peer-to-peer folder sync without a central server |
 | [Seafile](https://www.seafile.com/) | Dropbox, OneDrive | Web, Win, Mac, Linux, Mobile | GPL-2.0 (Community) * | 15.6k | Active | Medium | High-speed encrypted file sync with virtual drive mounting |
 | [ownCloud Infinite Scale](https://owncloud.com/) | Google Drive, SharePoint | Web, Win, Mac, Linux, Mobile | Apache-2.0 * | 2.2k | Active | Medium | Go-based enterprise file platform without a SQL database |
-| [Immich](https://immich.app/) | Google Photos, iCloud Photos | Web, Mobile | AGPL-3.0 | 123.4k | Active | Low | Self-hosted photo and video backup with local ML search |
-| [Rclone](https://rclone.org/) | Commercial cloud sync bridges | Win, Mac, Linux | MIT | 61.8k | Active | Medium | Encrypted CLI sync, backup, and mounting across 70+ cloud providers |
+| [Immich](https://immich.app/) | Google Photos, iCloud Photos | Web, Mobile | AGPL-3.0 | 124.6k | Active | Low | Self-hosted photo and video backup with local ML search |
+| [Rclone](https://rclone.org/) | Commercial cloud sync bridges | Win, Mac, Linux | MIT | 62.0k | Active | Medium | Encrypted CLI sync, backup, and mounting across 70+ cloud providers |
 
 ### Automation
 
@@ -218,12 +218,12 @@ Workflow engines, API connectors, IoT automation, and home control hubs.
 | Software | Alternative to | Platform | License | Stars | Activity | Migration | Best for |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Node-RED](https://nodered.org/) | Zapier, Make (IoT) | Web, Linux, Mac, Win | Apache-2.0 | 24.0k | Active | Medium | Flow-based programming for hardware devices, MQTT, and APIs |
-| [Activepieces](https://www.activepieces.com/) | Zapier, Make | Web | MIT (Community) * | 26.2k | Active | Low | No-code SaaS and AI workflow automation with TypeScript pieces |
+| [Activepieces](https://www.activepieces.com/) | Zapier, Make | Web | MIT (Community) * | 26.4k | Active | Low | No-code SaaS and AI workflow automation with TypeScript pieces |
 | [Automatisch](https://automatisch.io/) | Zapier | Web | AGPL-3.0 * | 14.1k | Maintained | Low | Self-hosted business workflow automation for GDPR compliance |
-| [Huginn](https://github.com/huginn/huginn) | IFTTT, Zapier | Web | MIT | 50.8k | Active | Medium | Autonomous web monitoring agents and scheduled alerts |
-| [Windmill](https://www.windmill.dev/) | Retool Workflows, Temporal | Web | AGPL-3.0 (Community) * | 19.2k | Active | Medium | Developer workflows turning Python, TS, or Bash scripts into apps |
+| [Huginn](https://github.com/huginn/huginn) | IFTTT, Zapier | Web | MIT | 50.9k | Active | Medium | Autonomous web monitoring agents and scheduled alerts |
+| [Windmill](https://www.windmill.dev/) | Retool Workflows, Temporal | Web | AGPL-3.0 (Community) * | 19.3k | Active | Medium | Developer workflows turning Python, TS, or Bash scripts into apps |
 | [Kestra](https://kestra.io/) | Prefect Cloud, Airflow Managed | Web | Apache-2.0 (OSS) * | 30.6k | Active | Medium | Declarative YAML orchestration for data and event workflows |
-| [Home Assistant](https://www.home-assistant.io/) | Apple Home, Google Home | Web, Linux, Mobile | Apache-2.0 | 93.1k | Active | Medium | Local smart-home automation with thousands of device integrations |
+| [Home Assistant](https://www.home-assistant.io/) | Apple Home, Google Home | Web, Linux, Mobile | Apache-2.0 | 93.4k | Active | Medium | Local smart-home automation with thousands of device integrations |
 
 ### E-commerce
 
@@ -232,10 +232,10 @@ Online storefronts, headless commerce engines, and self-hosted shopping carts.
 | Software | Alternative to | Platform | License | Stars | Activity | Migration | Best for |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [PrestaShop](https://www.prestashop-project.org/) | Shopify, BigCommerce | Web | OSL-3.0 | 9.3k | Active | Medium | Complete PHP online store with multi-currency and EU tax support |
-| [WooCommerce](https://woocommerce.com/) | Shopify | Web | GPL-3.0 | 10.6k | Active | Low | E-commerce stores running inside WordPress |
-| [Medusa](https://medusajs.com/) | Shopify Plus, Commercetools | Web | MIT | 37.8k | Active | High | Headless TypeScript commerce engine with modular APIs |
+| [WooCommerce](https://woocommerce.com/) | Shopify | Web | GPL-3.0 | 10.7k | Active | Low | E-commerce stores running inside WordPress |
+| [Medusa](https://medusajs.com/) | Shopify Plus, Commercetools | Web | MIT | 37.9k | Active | High | Headless TypeScript commerce engine with modular APIs |
 | [Saleor](https://saleor.io/) | Shopify Plus | Web | BSD-3-Clause | 23.7k | Active | High | GraphQL-first Python headless commerce for multi-channel retail |
-| [Bagisto](https://bagisto.com/) | Magento, Shopify | Web | MIT | 28.6k | Active | Medium | Laravel e-commerce storefront with multi-vendor extensions |
+| [Bagisto](https://bagisto.com/) | Magento, Shopify | Web | MIT | 28.7k | Active | Medium | Laravel e-commerce storefront with multi-vendor extensions |
 | [Vendure](https://www.vendure.io/) | Shopify Plus, Commercetools | Web | MIT | 8.7k | Active | High | Extensible NestJS and GraphQL headless commerce framework |
 | [OpenCart](https://www.opencart.com/) | Shopify, BigCommerce | Web | GPL-3.0 | 8.3k | Active | Medium | Lightweight PHP shopping cart for traditional shared hosting |
 
@@ -247,9 +247,9 @@ Double-entry bookkeeping, small-business invoicing, ERP accounting, and personal
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [GnuCash](https://www.gnucash.org/) | QuickBooks Desktop, Quicken | Win, Mac, Linux | GPL-2.0 | 4.5k | Active | Medium | Desktop double-entry accounting for individuals and small firms |
 | [Akaunting](https://akaunting.com/) | QuickBooks Online, Xero | Web | GPL-3.0 * | 10.4k | Active | Medium | Web invoicing, expense tracking, and small-business cash flow |
-| [Firefly III](https://www.firefly-iii.org/) | Mint, YNAB | Web | AGPL-3.0 | 25.5k | Active | Low | Self-hosted personal finance, budgets, and bank rule automation |
-| [Actual Budget](https://actualbudget.org/) | YNAB | Web, Win, Mac, Linux | MIT | 31.0k | Active | Low | Local-first envelope budgeting with optional self-hosted sync |
-| [ERPNext](https://erpnext.com/) | NetSuite, SAP Business One | Web | GPL-3.0 | 42.3k | Active | High | Full ERP accounting, inventory, payroll, and manufacturing |
+| [Firefly III](https://www.firefly-iii.org/) | Mint, YNAB | Web | AGPL-3.0 | 25.6k | Active | Low | Self-hosted personal finance, budgets, and bank rule automation |
+| [Actual Budget](https://actualbudget.org/) | YNAB | Web, Win, Mac, Linux | MIT | 31.1k | Active | Low | Local-first envelope budgeting with optional self-hosted sync |
+| [ERPNext](https://erpnext.com/) | NetSuite, SAP Business One | Web | GPL-3.0 | 42.6k | Active | High | Full ERP accounting, inventory, payroll, and manufacturing |
 | [hledger](https://hledger.org/) | Quicken, Excel ledgers | Win, Mac, Linux | GPL-3.0 | 4.9k | Active | High | Plain-text double-entry accounting stored in version control |
 
 ### Databases
@@ -258,14 +258,14 @@ Relational databases, analytical engines, key-value stores, and embedded backend
 
 | Software | Alternative to | Platform | License | Stars | Activity | Migration | Best for |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [PostgreSQL](https://www.postgresql.org/) | Oracle Database, SQL Server | Win, Mac, Linux | PostgreSQL | 23.3k | Active | Medium | Production OLTP, JSONB, geospatial, and vector workloads |
-| [MariaDB](https://mariadb.org/) | MySQL Enterprise, SQL Server | Win, Mac, Linux | GPL-2.0 | 8.8k | Active | Low | Drop-in MySQL-compatible relational database for web apps |
-| [SQLite](https://www.sqlite.org/) | Embedded commercial databases | Win, Mac, Linux, Mobile | Public Domain | 11.4k | Active | Low | Zero-configuration single-file SQL database for apps and edge |
-| [ClickHouse](https://clickhouse.com/) | Snowflake, BigQuery | Linux, Mac | Apache-2.0 | 51.6k | Active | High | Real-time columnar analytics over billions of event rows |
-| [DuckDB](https://duckdb.org/) | Snowflake (local), Databricks | Win, Mac, Linux | MIT | 44.2k | Active | Low | In-process OLAP SQL over Parquet, CSV, and JSON files |
-| [Valkey](https://valkey.io/) | Redis Enterprise | Linux, Mac | BSD-3-Clause | 28.1k | Active | Low | High-performance in-memory cache, pub/sub, and message broker |
-| [Meilisearch](https://www.meilisearch.com/) | Algolia | Linux, Mac, Win | MIT | 60.3k | Active | Low | Typo-tolerant instant full-text and hybrid search engine |
-| [Supabase](https://supabase.com/) | Firebase | Web, Linux | Apache-2.0 * | 116.3k | Active | Low | Postgres-backed Backend-as-a-Service with auth, storage, and realtime |
+| [PostgreSQL](https://www.postgresql.org/) | Oracle Database, SQL Server | Win, Mac, Linux | PostgreSQL | 23.4k | Active | Medium | Production OLTP, JSONB, geospatial, and vector workloads |
+| [MariaDB](https://mariadb.org/) | MySQL Enterprise, SQL Server | Win, Mac, Linux | GPL-2.0 | 8.9k | Active | Low | Drop-in MySQL-compatible relational database for web apps |
+| [SQLite](https://www.sqlite.org/) | Embedded commercial databases | Win, Mac, Linux, Mobile | Public Domain | 11.5k | Active | Low | Zero-configuration single-file SQL database for apps and edge |
+| [ClickHouse](https://clickhouse.com/) | Snowflake, BigQuery | Linux, Mac | Apache-2.0 | 51.8k | Active | High | Real-time columnar analytics over billions of event rows |
+| [DuckDB](https://duckdb.org/) | Snowflake (local), Databricks | Win, Mac, Linux | MIT | 44.6k | Active | Low | In-process OLAP SQL over Parquet, CSV, and JSON files |
+| [Valkey](https://valkey.io/) | Redis Enterprise | Linux, Mac | BSD-3-Clause | 28.2k | Active | Low | High-performance in-memory cache, pub/sub, and message broker |
+| [Meilisearch](https://www.meilisearch.com/) | Algolia | Linux, Mac, Win | MIT | 60.4k | Active | Low | Typo-tolerant instant full-text and hybrid search engine |
+| [Supabase](https://supabase.com/) | Firebase | Web, Linux | Apache-2.0 * | 116.6k | Active | Low | Postgres-backed Backend-as-a-Service with auth, storage, and realtime |
 
 ### 3D Modeling
 
@@ -273,11 +273,11 @@ Relational databases, analytical engines, key-value stores, and embedded backend
 
 | Software | Alternative to | Platform | License | Stars | Activity | Migration | Best for |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Blender](https://www.blender.org/) | Autodesk Maya, 3ds Max | Win, Mac, Linux | GPL-3.0 | 24.1k | Active | Medium | 3D modeling, sculpting, VFX, rendering, and animation |
-| [FreeCAD](https://www.freecad.org/) | SolidWorks, Fusion 360 | Win, Mac, Linux | LGPL-2.1 | 36.8k | Active | High | Parametric 3D CAD for mechanical engineering and 3D printing |
-| [OpenSCAD](https://openscad.org/) | Fusion 360 (parametric) | Win, Mac, Linux | GPL-2.0 | 10.9k | Active | Medium | Code-driven 3D solid CAD models for programmable parts |
-| [Godot Engine](https://godotengine.org/) | Unity, Unreal Engine | Win, Mac, Linux, Web | MIT | 122.6k | Active | Medium | Cross-platform 2D and 3D game development without royalties |
-| [LibreCAD](https://librecad.org/) | AutoCAD 2D | Win, Mac, Linux | GPL-2.0 | 6.7k | Active | Low | 2D technical drafting with native DXF file support |
+| [Blender](https://www.blender.org/) | Autodesk Maya, 3ds Max | Win, Mac, Linux | GPL-3.0 | 24.5k | Active | Medium | 3D modeling, sculpting, VFX, rendering, and animation |
+| [FreeCAD](https://www.freecad.org/) | SolidWorks, Fusion 360 | Win, Mac, Linux | LGPL-2.1 | 37.1k | Active | High | Parametric 3D CAD for mechanical engineering and 3D printing |
+| [OpenSCAD](https://openscad.org/) | Fusion 360 (parametric) | Win, Mac, Linux | GPL-2.0 | 11.0k | Active | Medium | Code-driven 3D solid CAD models for programmable parts |
+| [Godot Engine](https://godotengine.org/) | Unity, Unreal Engine | Win, Mac, Linux, Web | MIT | 123.1k | Active | Medium | Cross-platform 2D and 3D game development without royalties |
+| [LibreCAD](https://librecad.org/) | AutoCAD 2D | Win, Mac, Linux | GPL-2.0 | 6.8k | Active | Low | 2D technical drafting with native DXF file support |
 | [MeshLab](https://www.meshlab.net/) | Geomagic Wrap | Win, Mac, Linux | GPL-3.0 | 6.0k | Active | Low | Processing, cleaning, and repairing 3D scanned triangular meshes |
 <!-- END:CATALOG -->
 
