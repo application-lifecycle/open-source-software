@@ -945,6 +945,27 @@
       "link_ok": true
     },
     {
+      "id": "obop",
+      "name": "obop",
+      "category": "crm",
+      "url": "https://github.com/SpaceCorps/obop",
+      "github": "SpaceCorps/obop",
+      "alternative_to": "Salesforce, HubSpot",
+      "platforms": [
+        "Web"
+      ],
+      "license": "AGPL-3.0-only",
+      "open_core": false,
+      "best_for": "Tracking leads and turning quotes into orders and draft invoices",
+      "migration": "Medium",
+      "stars": 6,
+      "last_pushed": "2027-01-02",
+      "status": "Active",
+      "last_release": "2027-01-02",
+      "latest_tag": "v0.2.8",
+      "link_ok": true
+    },
+    {
       "id": "openproject",
       "name": "OpenProject",
       "category": "project-management",

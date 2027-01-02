@@ -16,6 +16,7 @@ Open-source CRM platforms give sales and operations teams full ownership of cust
 | [Frappe CRM](https://frappe.io/crm) | HubSpot, Pipedrive | Web | AGPL-3.0 | 4.2k | 2026-12-18 | Active | Medium | Clean deal pipeline that connects natively to ERPNext |
 | [Krayin CRM](https://krayincrm.com/) | Pipedrive, Zoho CRM | Web | MIT | 24.4k | 2026-12-28 | Active | Medium | Laravel-based CRM for small and mid-sized teams |
 | [Dolibarr](https://www.dolibarr.org/) | Salesforce, NetSuite | Web | GPL-3.0 | 8.0k | 2026-11-25 | Active | High | Combined CRM and ERP for SMEs and freelancers |
+| [obop](https://github.com/SpaceCorps/obop) | Salesforce, HubSpot | Web | AGPL-3.0-only | 6 | 2027-01-02 | Active | Medium | Tracking leads and turning quotes into orders and draft invoices |
 <!-- END:CATEGORY_TABLE -->
 
 ## How to choose an open-source CRM

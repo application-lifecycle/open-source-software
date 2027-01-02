@@ -3,7 +3,7 @@
 A curated directory of the best open-source software organized by category, platform, license, commercial alternative, and migration difficulty. Every project listed here publishes its source code under an open-source license, and open-core editions are marked explicitly so you know what is free to self-host and what requires a paid tier.
 
 <!-- START:STATS -->
-Catalog size: 115 open-source projects across 16 categories (30 use an open-core model, marked with `*` in the license column). Last automated sync: 2026-12-28.
+Catalog size: 116 open-source projects across 16 categories (30 use an open-core model, marked with `*` in the license column). Last automated sync: 2026-12-28.
 <!-- END:STATS -->
 
 ## Popular commercial software and open-source alternatives
@@ -34,7 +34,7 @@ If you want a fast starting point before browsing the full OSS software catalog,
 - [Design & Graphics](#design--graphics) (8)
 - [Video Editing](#video-editing) (7)
 - [Audio Editing](#audio-editing) (6)
-- [CRM](#crm) (7)
+- [CRM](#crm) (8)
 - [Project Management](#project-management) (8)
 - [Artificial Intelligence](#artificial-intelligence) (8)
 - [Development](#development) (10)
@@ -123,6 +123,7 @@ Customer relationship management platforms for sales pipelines, support teams, a
 | [Frappe CRM](https://frappe.io/crm) | HubSpot, Pipedrive | Web | AGPL-3.0 | 4.2k | Active | Medium | Clean deal pipeline that connects natively to ERPNext |
 | [Krayin CRM](https://krayincrm.com/) | Pipedrive, Zoho CRM | Web | MIT | 24.4k | Active | Medium | Laravel-based CRM for small and mid-sized teams |
 | [Dolibarr](https://www.dolibarr.org/) | Salesforce, NetSuite | Web | GPL-3.0 | 8.0k | Active | High | Combined CRM and ERP for SMEs and freelancers |
+| [obop](https://github.com/SpaceCorps/obop) | Salesforce, HubSpot | Web | AGPL-3.0-only | 6 | Active | Medium | Tracking leads and turning quotes into orders and draft invoices |
 
 ### Project Management
 
